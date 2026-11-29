@@ -4156,7 +4156,8 @@ function loop(){clearTimeout(tm);if(auto&&!red)tm=setTimeout(function(){go((cur+
 B.forEach(function(b,k){b.addEventListener('click',function(){auto=false;m.classList.add('stop');clearTimeout(tm);go(k)})});
 function charge(){if(loaded)return;loaded=true;F.forEach(function(im){if(im.dataset.src){im.src=im.dataset.src}})}
 function tour(ts){if(vis&&!red&&ts-last>120){var n=(fi+1)%F.length;if(F[n].complete&&F[n].naturalWidth){F[fi].classList.remove('on');F[n].classList.add('on');fi=n}last=ts}requestAnimationFrame(tour)}
-if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis){charge();loop()}else clearTimeout(tm)},{rootMargin:'200px',threshold:.1}).observe(m);else{vis=true;charge();loop()}
+function voir(){var r=m.getBoundingClientRect(),v=r.width>0&&r.bottom>-200&&r.top<innerHeight+200;if(v&&!vis){vis=true;charge();loop()}else if(!v&&vis){vis=false;clearTimeout(tm)}}
+addEventListener('scroll',voir,{passive:true});addEventListener('resize',voir);addEventListener('hashchange',function(){setTimeout(voir,300)});setInterval(voir,700);voir();
 requestAnimationFrame(tour);
 })();
 </script>
