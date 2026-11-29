@@ -4119,21 +4119,21 @@ i.mo-fl.mo-fl-cl{background:currentColor}
 @keyframes mgProg{to{width:100%}}
 .mgS{grid-area:s;position:relative;aspect-ratio:1/1;max-height:600px;width:100%;perspective:1100px;isolation:isolate}
 .mgC{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
-.mgDisc{position:absolute;left:50%;bottom:9%;width:58%;aspect-ratio:4/1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(196,30,58,.5),rgba(196,30,58,.14) 60%,rgba(196,30,58,0));z-index:1}
-.mgDisc::before,.mgDisc::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(196,30,58,.5)}
-.mgDisc::before{inset:18% 14%}.mgDisc::after{inset:-14% -10%;border-color:rgba(196,30,58,.22)}
+.mgDisc{position:absolute;left:50%;bottom:9%;width:58%;aspect-ratio:4/1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(94,21,34,.5),rgba(94,21,34,.14) 60%,rgba(94,21,34,0));z-index:1}
+.mgDisc::before,.mgDisc::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(94,21,34,.5)}
+.mgDisc::before{inset:18% 14%}.mgDisc::after{inset:-14% -10%;border-color:rgba(94,21,34,.22)}
 .mgR{position:absolute;left:50%;bottom:9%;width:58%;aspect-ratio:4/1;transform:translateX(-50%);z-index:1;pointer-events:none}
-.mgR i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(196,30,58,.35);animation:mgRise 4.5s cubic-bezier(.2,.6,.3,1) infinite}
+.mgR i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(94,21,34,.35);animation:mgRise 4.5s cubic-bezier(.2,.6,.3,1) infinite}
 .mgR i:nth-child(2){animation-delay:-1.5s}.mgR i:nth-child(3){animation-delay:-3s}
 @keyframes mgRise{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:.9}100%{transform:translateY(-420%) scale(1.25);opacity:0}}
 @keyframes mgSpin{to{transform:rotate(360deg)}}
-.mgBeam{position:absolute;left:50%;bottom:13%;width:86%;height:80%;transform:translateX(-50%);clip-path:polygon(36% 100%,64% 100%,100% 0,0 0);background:linear-gradient(0deg,rgba(196,30,58,.22),rgba(196,30,58,.05) 60%,rgba(196,30,58,0));z-index:0;animation:mgFl 5s steps(1) infinite}
+.mgBeam{position:absolute;left:50%;bottom:13%;width:86%;height:80%;transform:translateX(-50%);clip-path:polygon(36% 100%,64% 100%,100% 0,0 0);background:linear-gradient(0deg,rgba(94,21,34,.22),rgba(94,21,34,.05) 60%,rgba(94,21,34,0));z-index:0;animation:mgFl 5s steps(1) infinite}
 .mgF{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;backface-visibility:hidden}.mgF.on{opacity:1}
 .mgObj{position:absolute;left:50%;top:44%;width:96%;aspect-ratio:4/3;transform:translate(-50%,-50%);transform-style:preserve-3d;z-index:2;animation:mgFloat 8s ease-in-out infinite alternate}
 .mgI{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:-webkit-optimize-contrast;backface-visibility:hidden;clip-path:inset(100% 0 0 0);opacity:0}
 .mgI.on{opacity:1;clip-path:inset(0 0 0 0);transition:clip-path 1.5s cubic-bezier(.65,0,.35,1),opacity .2s}
 .mgI.out{opacity:0;clip-path:inset(0 0 0 0);filter:blur(4px);transition:opacity .9s,filter .9s}
-.mgLine{position:absolute;left:-6%;right:-6%;height:2px;top:100%;background:linear-gradient(90deg,rgba(196,30,58,0),rgba(196,30,58,.95),rgba(196,30,58,0));box-shadow:0 0 18px 3px rgba(196,30,58,.45);opacity:0}
+.mgLine{position:absolute;left:-6%;right:-6%;height:2px;top:100%;background:linear-gradient(90deg,rgba(94,21,34,0),rgba(94,21,34,.95),rgba(94,21,34,0));box-shadow:0 0 18px 3px rgba(94,21,34,.45);opacity:0}
 .mgObj.scan .mgLine{animation:mgScan 1.5s cubic-bezier(.65,0,.35,1)}
 @keyframes mgScan{0%{top:100%;opacity:1}90%{opacity:1}100%{top:0;opacity:0}}
 @keyframes mgFloat{0%{transform:translate(-50%,-50%) translateY(6px)}100%{transform:translate(-50%,-50%) translateY(-10px)}}
