@@ -56,7 +56,14 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 
 ## Charte
 
-- Couleurs : bordeaux `#5E1522` (boutons, hologrammes), beige `#F3EDE4`, sable `#EAE1D4`, blanc cassé `#FFFDFA`, encre `#1C1613`, brun `#4A3326`, cognac `#9C6B45`, laiton `#A9824A`, taupe `#62574F`.
+- **Couleurs (décision de la dirigeante du 10/12) : uniquement bordeaux, blanc et blanc cassé. Plus aucun brun, cognac, laiton, taupe ni noir.**
+  - bordeaux `#5E1522` (boutons, accents, aplats), bordeaux profond `#3E0D16` (survol, pied de page)
+  - encre `#2A0A10` (titres, texte fort), texte `#4A1C24`, texte doux `#7A4650` (légendes)
+  - blanc `#FFFDFA` (cartes, texte sur bordeaux), blanc cassé `#F3EDE4` (fond principal), blanc cassé profond `#EAE1D4` (bandes, champs)
+  - texte secondaire sur bordeaux `#E3CCD0` ; italique sur bordeaux en blanc cassé
+- Référence complète : le design system « Maison Ouvrage » (https://claude.ai/artifact/WabRbq6nWPv5q2GudWcFPr) : couleurs, typographie, composants, voix et ton, e-mails, réseaux sociaux.
+- E-mails : toujours partir de `pilotage/modele-email.html` (logo `img/marque-logo.png` en cid:att0, police serif, bouton pilule bordeaux, signature, mention « stop »).
+- Carrousels : `pilotage/outils/carrousel.py` applique déjà ces couleurs.
 - Typographie : serif (DejaVu Serif) et sa version condensée.
 - Logo : monogramme dans un octogone. Les couvertures Instagram « À la une » n'affichent qu'une seule lettre.
 - Ton : français soigné, phrases claires, vocabulaire du métier expliqué. Formuler les titres comme un besoin du lecteur (« Vous cherchez… »).
@@ -85,3 +92,4 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 - 10/12 : marchés publics : ne pas écrire à l'acheteur. On dépose l'offre sur la plateforme (PLACE), et la visite est souvent obligatoire. Repérer ces marchés tôt et les transmettre à une entreprise du Club avant la date de visite.
 - 10/12 : les chasseurs immobiliers sont une cible clé (leurs acquéreurs achètent des biens à travaux). Proposition : estimation et 3D avant l'offre. Home Select a déjà été contacté (24/11, relance le 07/12) : ne plus le relancer.
 - 10/12 : l'adresse contact@lesdecoreuses.fr n'existe pas (e-mail revenu) : ne plus l'utiliser.
+- 10/12 : nouvelle charte bordeaux, blanc et blanc cassé (bruns retirés) appliquée au générateur de carrousels, au logo des e-mails et au nouveau modèle `pilotage/modele-email.html`. Le site public garde encore quelques bruns à remplacer.
