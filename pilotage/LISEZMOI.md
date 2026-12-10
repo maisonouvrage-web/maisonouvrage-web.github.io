@@ -26,5 +26,5 @@
 1. Lancer `python3 -I pilotage/outils/appels-offres.py` : la veille du jour s'écrit dans `appels-offres/`.
 2. Choisir les 3 à 5 meilleures pistes et, pour chacune, une ou deux entreprises du réseau dont le métier correspond au lot.
 3. Écrire les textes dans `appels-offres/AAAA-MM-JJ-mails.json`, puis lancer `python3 -I pilotage/outils/email.py appels-offres/AAAA-MM-JJ-mails.json`.
-4. Créer les brouillons Gmail avec le logo `img/marque-logo.png` en première pièce jointe, inline. Relire chaque brouillon : logo et bouton bordeaux présents.
+4. Créer les brouillons Gmail avec le logo `img/marque-logo.png` en première pièce jointe, inline. Relire chaque brouillon (FULL_CONTENT) : logo présent en haut et en bas (deux `cid:att0_…`), texte sobre sans cadre ni couleur.
 5. Respecter les délais : 7 jours après le dernier message sans réponse, 2 relances au plus. Noter l'envoi dans HubSpot.

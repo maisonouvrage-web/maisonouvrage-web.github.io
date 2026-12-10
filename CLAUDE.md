@@ -62,7 +62,7 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
   - blanc `#FFFDFA` (cartes, texte sur bordeaux), blanc cassé `#F3EDE4` (fond principal), blanc cassé profond `#EAE1D4` (bandes, champs)
   - texte secondaire sur bordeaux `#E3CCD0` ; italique sur bordeaux en blanc cassé
 - Référence complète : le design system « Maison Ouvrage » (https://claude.ai/artifact/WabRbq6nWPv5q2GudWcFPr) : couleurs, typographie, composants, voix et ton, e-mails, réseaux sociaux.
-- E-mails : toujours partir de `pilotage/modele-email.html` (logo `img/marque-logo.png` en cid:att0, police serif, bouton pilule bordeaux, signature, mention « stop »).
+- E-mails : toujours partir de `pilotage/modele-email.html` ou de `pilotage/outils/email.py`. **Style sobre** : logo `img/marque-logo.png` (cid:att0) tout en haut ET tout en bas, texte normal noir en Arial, titres en gras, listes à puces, lien Calendly en simple lien, signature, mention « stop ». Pas de cadre, pas de fond, pas de bouton, ni brun ni bordeaux dans les e-mails.
 - Carrousels : `pilotage/outils/carrousel.py` applique déjà ces couleurs.
 - Typographie : serif (DejaVu Serif) et sa version condensée.
 - Logo : monogramme dans un octogone. Les couvertures Instagram « À la une » n'affichent qu'une seule lettre.
@@ -96,3 +96,4 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 - 10/12 : **chaque e-mail part avec le logo en tête** (rappel de la dirigeante, déjà demandé auparavant). Toujours le générer avec `pilotage/outils/email.py` et joindre `img/marque-logo.png` en PREMIÈRE pièce jointe, inline (`cid:att0`). Jamais d'e-mail en texte brut. Après création, relire le brouillon (FULL_CONTENT) et vérifier `cid:att0_…` et le bouton.
 - 10/12 : Gmail retire `background` des styles en ligne : un bouton en `background:` devient blanc sur blanc. Toujours mettre `bgcolor` + `background-color` + `<font color>` (corrigé dans le modèle et le générateur).
 - 10/12 : appels d'offres : `pilotage/outils/appels-offres.py` lit 5 sources (BOAMP, Maximilien, PLACE, Marchés Online, TED), fusionne les doublons et écrit `pilotage/appels-offres/AAAA-MM-JJ.md`. Marchés Online apporte les bailleurs sociaux (Seqens, ICF, LHSF…) absents du BOAMP. Les pistes sont transmises aux entreprises du réseau, jamais à l'acheteur.
+- 10/12 : **e-mails sobres** (demande de la dirigeante : « le marron c'est pas beau, surtout avec l'encadré »). Logo tout en haut et tout en bas, écriture normale avec des puces, aucun cadre ni couleur. La charte bordeaux reste pour le site et Instagram, pas pour les e-mails. Vérifier dans FULL_CONTENT deux images `cid:att0_…`.

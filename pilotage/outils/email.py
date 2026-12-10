@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fabrique les e-mails Maison Ouvrage à partir du modèle de la charte (logo en tête).
+"""Fabrique les e-mails Maison Ouvrage à partir du modèle de la charte (logo tout en haut et tout en bas, texte simple).
 
 Usage :
     python3 -I pilotage/outils/email.py pilotage/appels-offres/2026-12-10-mails.json
@@ -21,44 +21,42 @@ import os
 import re
 import sys
 
-BORDEAUX, ENCRE, TEXTE, DOUX = "#5E1522", "#2A0A10", "#4A1C24", "#7A4650"
-SERIF = "Georgia, &quot;DejaVu Serif&quot;, serif"
+POLICE = "Arial, Helvetica, sans-serif"
 CALENDLY = "https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage"
 SITE = "https://maisonouvrage-web.github.io/"
 LOGO = os.path.join(os.path.dirname(__file__), "..", "..", "img", "marque-logo.png")
+# Style voulu par la dirigeante (10/12) : logo tout en haut et tout en bas, et entre les deux
+# un texte simple, noir, sans cadre, sans fond, sans couleur bordeaux ou marron, avec des puces.
+IMG_LOGO = '<img src="cid:att0" width="210" height="45" alt="Maison Ouvrage" style="display:block;border:0;width:210px;height:45px">'
+
+
+def simple(t):
+    # retire les couleurs et styles éventuels des liens écrits dans les textes
+    return re.sub(r'(<a [^>]*?)\s*style="[^"]*"', r"\1", t)
 
 
 def bloc_html(b):
     if "p" in b:
-        return f'<p style="margin:0 0 14px">{b["p"]}</p>'
+        return f'<p style="margin:0 0 12px">{simple(b["p"])}</p>'
     if "h" in b:
-        return (
-            f'<p style="margin:20px 0 8px;font-size:12px;letter-spacing:.12em;'
-            f'text-transform:uppercase;color:{BORDEAUX}"><b>{b["h"]}</b></p>'
-        )
+        return f'<p style="margin:18px 0 6px"><b>{simple(b["h"])}</b></p>'
     if "ul" in b:
-        items = "".join(f'<li style="margin:0 0 4px">{x}</li>' for x in b["ul"])
-        return f'<ul style="margin:0 0 14px;padding-left:22px">{items}</ul>'
+        items = "".join(f'<li style="margin:0 0 4px">{simple(x)}</li>' for x in b["ul"])
+        return f'<ul style="margin:0 0 12px;padding-left:22px">{items}</ul>'
     raise ValueError(b)
 
 
 def rendu_html(mail):
     corps = "\n".join(bloc_html(b) for b in mail["blocs"])
     bouton = mail.get("bouton", "Choisir un créneau de 15 minutes")
-    return f"""<div dir="ltr" style="background-color:#F3EDE4;padding:24px 12px">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" bgcolor="#FFFDFA" style="border-collapse:collapse;max-width:600px;margin:0 auto;background-color:#FFFDFA;border:1px solid #E6D3D6;border-radius:14px">
-<tr><td style="padding:26px 32px 14px;border-bottom:1px solid {BORDEAUX}"><img src="cid:att0" width="210" height="45" alt="Maison Ouvrage" style="display:block;border:0;width:210px;height:45px"></td></tr>
-<tr><td style="padding:26px 32px 8px;font-family:{SERIF};font-size:15px;line-height:1.65;color:{TEXTE}">
+    return f"""<div dir="ltr" style="font-family:{POLICE};font-size:14px;line-height:1.55;color:#222222;max-width:640px">
+<p style="margin:0 0 20px">{IMG_LOGO}</p>
 {corps}
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 22px;border-collapse:separate"><tr><td bgcolor="{BORDEAUX}" style="background-color:{BORDEAUX};border-radius:999px;padding:13px 26px"><a href="{CALENDLY}" style="color:#FFFDFA;text-decoration:none;font-family:{SERIF};font-size:14px"><font color="#FFFDFA">{bouton} &rarr;</font></a></td></tr></table>
-<p style="margin:0 0 18px">Bien cordialement,</p>
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse"><tr><td style="border-left:2px solid {BORDEAUX};padding:2px 0 2px 12px;font-family:{SERIF};font-size:13px;line-height:1.55;color:{DOUX}">
-<span style="color:{ENCRE};font-size:15px">Maison <i style="color:{BORDEAUX}">Ouvrage</i></span><br>Rénovation de prestige<br>
-<a href="mailto:maisonouvrage@gmail.com" style="color:{BORDEAUX};text-decoration:none">maisonouvrage@gmail.com</a> · <a href="{SITE}" style="color:{BORDEAUX};text-decoration:none">maisonouvrage-web.github.io</a>
-</td></tr></table>
-</td></tr>
-<tr><td style="padding:18px 32px 24px;font-family:{SERIF};font-size:11.5px;line-height:1.5;color:{DOUX}">Vous recevez ce message à titre professionnel. Pour ne plus être contacté, il suffit de répondre « stop ».</td></tr>
-</table>
+<p style="margin:0 0 12px"><a href="{CALENDLY}">{bouton}</a></p>
+<p style="margin:18px 0 4px">Bien cordialement,</p>
+<p style="margin:0 0 16px">Maison Ouvrage<br>Rénovation de prestige, Paris et Île-de-France<br><a href="mailto:maisonouvrage@gmail.com">maisonouvrage@gmail.com</a> · <a href="{SITE}">maisonouvrage-web.github.io</a></p>
+<p style="margin:0 0 16px">{IMG_LOGO}</p>
+<p style="margin:0;font-size:12px;color:#666666">Vous recevez ce message à titre professionnel. Pour ne plus être contacté, il suffit de répondre « stop ».</p>
 </div>"""
 
 
@@ -68,7 +66,7 @@ def rendu_texte(mail):
         if "p" in b:
             lignes.append(b["p"])
         elif "h" in b:
-            lignes.append(b["h"].upper())
+            lignes.append(b["h"])
         else:
             lignes += [f"- {x}" for x in b["ul"]]
         lignes.append("")
@@ -76,8 +74,8 @@ def rendu_texte(mail):
     t = re.sub(r"<a [^>]*href=['\"]([^'\"]+)['\"][^>]*>(.*?)</a>", r"\2 (\1)", t)
     t = html.unescape(re.sub(r"<[^>]+>", "", t))
     return (
-        t + f"\nChoisir un créneau de 15 minutes : {CALENDLY}\n\nBien cordialement,\n\n"
-        "Maison Ouvrage\nRénovation de prestige\nmaisonouvrage@gmail.com · maisonouvrage-web.github.io\n\n"
+        t + f"Choisir un créneau de 15 minutes : {CALENDLY}\n\nBien cordialement,\n\n"
+        "Maison Ouvrage\nRénovation de prestige, Paris et Île-de-France\nmaisonouvrage@gmail.com · maisonouvrage-web.github.io\n\n"
         "Vous recevez ce message à titre professionnel. Pour ne plus être contacté, "
         "il suffit de répondre « stop »."
     )
@@ -90,7 +88,7 @@ def main():
     os.makedirs(dossier, exist_ok=True)
     for m in mails:
         h = rendu_html(m)
-        assert 'src="cid:att0"' in h  # le logo est obligatoire
+        assert h.count('src="cid:att0"') == 2  # le logo est obligatoire
         open(os.path.join(dossier, m["cle"] + ".html"), "w", encoding="utf-8").write(h)
         open(os.path.join(dossier, m["cle"] + ".txt"), "w", encoding="utf-8").write(
             rendu_texte(m)

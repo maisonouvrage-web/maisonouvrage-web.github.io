@@ -1,125 +1,21 @@
 <!--
-Modèle d'e-mail Maison Ouvrage (design system du 10/12 : bordeaux, blanc, blanc cassé ; plus aucun brun ni gris).
+Modèle d'e-mail Maison Ouvrage (décision de la dirigeante du 10/12 : style sobre).
 À utiliser pour TOUS les e-mails : démarchage, relances, réponses, prises de nouvelles.
-- Logo : img/marque-logo.png en première pièce jointe, inline, appelé par src="cid:att0" (210 × 45).
-- Remplacer les blocs {{…}}. Un seul bouton par e-mail. Plus simple : générer l'e-mail avec pilotage/outils/email.py. Garder les styles en ligne tels quels (Gmail ignore les <style>).
-- Police : serif (Georgia, repli de DejaVu Serif dans les messageries).
-Couleurs : bordeaux #5E1522 · encre #2A0A10 · texte #4A1C24 · texte doux #7A4650 · blanc #FFFDFA · blanc cassé #F3EDE4 · filet #E6D3D6
+- Logo img/marque-logo.png TOUT EN HAUT et TOUT EN BAS : première pièce jointe, inline, appelée deux fois par src="cid:att0" (210 × 45).
+- Texte normal noir, police Arial, titres en gras, listes à puces. Pas de cadre, pas de fond coloré, pas de bouton, pas de brun ni de bordeaux.
+- Le lien Calendly est un simple lien texte.
+- Plus simple : générer l'e-mail avec pilotage/outils/email.py. Garder les styles en ligne (Gmail ignore les <style>).
 -->
-<div dir="ltr" style="background-color: #f3ede4; padding: 24px 12px">
-  <table
-    role="presentation"
-    cellpadding="0"
-    cellspacing="0"
-    border="0"
-    width="100%"
-    bgcolor="#FFFDFA"
-    style="
-      border-collapse: collapse;
-      max-width: 600px;
-      margin: 0 auto;
-      background-color: #fffdfa;
-      border: 1px solid #e6d3d6;
-      border-radius: 14px;
-    "
-  >
-    <tr>
-      <td style="padding: 26px 32px 14px; border-bottom: 1px solid #5e1522">
-        <img
-          src="cid:att0"
-          width="210"
-          height="45"
-          alt="Maison Ouvrage"
-          style="display: block; border: 0; width: 210px; height: 45px"
-        />
-      </td>
-    </tr>
-    <tr>
-      <td
-        style="
-          padding: 26px 32px 8px;
-          font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
-          font-size: 15px;
-          line-height: 1.65;
-          color: #4a1c24;
-        "
-      >
-        <p style="margin: 0 0 14px">Bonjour,</p>
-        <p style="margin: 0 0 14px">
-          {{Paragraphe d'accroche lié à leur métier}}
-        </p>
-        <p style="margin: 0 0 14px">
-          {{Qui nous sommes et ce que nous leur apportons}}
-        </p>
-        <ul style="margin: 0 0 14px; padding-left: 22px">
-          <li style="margin: 0 0 4px">{{point 1}}</li>
-          <li style="margin: 0 0 4px">{{point 2}}</li>
-        </ul>
-        <p style="margin: 0 0 14px">
-          {{Phrase avec lien}}
-          <a href="https://maisonouvrage-web.github.io/" style="color: #5e1522"
-            >{{texte du lien}}</a
-          >
-        </p>
-        <!-- Bouton : Gmail supprime « background » en style ; garder bgcolor + background-color + <font color>. -->
-        <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 6px 0 22px; border-collapse: separate">
-          <tr>
-            <td bgcolor="#5E1522" style="background-color: #5e1522; border-radius: 999px; padding: 13px 26px">
-              <a href="https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage" style="color: #fffdfa; text-decoration: none; font-family: Georgia, &quot;DejaVu Serif&quot;, serif; font-size: 14px"><font color="#FFFDFA">Choisir un créneau de 15 minutes &rarr;</font></a>
-            </td>
-          </tr>
-        </table>
-        <p style="margin: 0 0 18px">Bien cordialement,</p>
-        <table
-          role="presentation"
-          cellpadding="0"
-          cellspacing="0"
-          border="0"
-          style="border-collapse: collapse"
-        >
-          <tr>
-            <td
-              style="
-                border-left: 2px solid #5e1522;
-                padding: 2px 0 2px 12px;
-                font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
-                font-size: 13px;
-                line-height: 1.55;
-                color: #7a4650;
-              "
-            >
-              <span style="color: #2a0a10; font-size: 15px"
-                >Maison <i style="color: #5e1522">Ouvrage</i></span
-              ><br />Rénovation de prestige<br />
-              <a
-                href="mailto:maisonouvrage@gmail.com"
-                style="color: #5e1522; text-decoration: none"
-                >maisonouvrage@gmail.com</a
-              >
-              ·
-              <a
-                href="https://maisonouvrage-web.github.io/"
-                style="color: #5e1522; text-decoration: none"
-                >maisonouvrage-web.github.io</a
-              >
-            </td>
-          </tr>
-        </table>
-      </td>
-    </tr>
-    <tr>
-      <td
-        style="
-          padding: 18px 32px 24px;
-          font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
-          font-size: 11.5px;
-          line-height: 1.5;
-          color: #7a4650;
-        "
-      >
-        Vous recevez ce message à titre professionnel. Pour ne plus être
-        contacté, il suffit de répondre « stop ».
-      </td>
-    </tr>
-  </table>
+<div dir="ltr" style="font-family:Arial, Helvetica, sans-serif;font-size:14px;line-height:1.55;color:#222222;max-width:640px">
+<p style="margin:0 0 20px"><img src="cid:att0" width="210" height="45" alt="Maison Ouvrage" style="display:block;border:0;width:210px;height:45px"></p>
+<p style="margin:0 0 12px">{{Bonjour …,}}</p>
+<p style="margin:0 0 12px">{{Phrase d'accroche liée à leur métier.}}</p>
+<p style="margin:18px 0 6px"><b>{{Titre de section}}</b></p>
+<ul style="margin:0 0 12px;padding-left:22px"><li style="margin:0 0 4px">{{Point 1}}</li><li style="margin:0 0 4px">{{Point 2}}</li></ul>
+<p style="margin:0 0 12px">{{Paragraphe}}</p>
+<p style="margin:0 0 12px"><a href="https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage">Choisir un créneau de 15 minutes</a></p>
+<p style="margin:18px 0 4px">Bien cordialement,</p>
+<p style="margin:0 0 16px">Maison Ouvrage<br>Rénovation de prestige, Paris et Île-de-France<br><a href="mailto:maisonouvrage@gmail.com">maisonouvrage@gmail.com</a> · <a href="https://maisonouvrage-web.github.io/">maisonouvrage-web.github.io</a></p>
+<p style="margin:0 0 16px"><img src="cid:att0" width="210" height="45" alt="Maison Ouvrage" style="display:block;border:0;width:210px;height:45px"></p>
+<p style="margin:0;font-size:12px;color:#666666">Vous recevez ce message à titre professionnel. Pour ne plus être contacté, il suffit de répondre « stop ».</p>
 </div>
