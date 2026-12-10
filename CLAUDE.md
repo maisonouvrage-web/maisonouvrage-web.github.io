@@ -60,4 +60,4 @@ Ingénieur, architecte et commercial à la fois.
 - 28/11 : les textes trop abstraits ont été réécrits. Expliquer les sigles (TCE, DO, RC décennale, lots).
 - 29/11 : section « Vous êtes plutôt » en hologrammes 3D bordeaux qui tournent lentement. Pas de gris, pas de particules, rendu net en pleine résolution.
 - 07/12 : mentions légales : Maison Ouvrage (EI). AP.INVEST a été retiré.
-- 10/12 : création de ce fichier mémoire.
+- 10/12 : création de ce fichier mémoire. Veille automatique chaque lundi : rapport dans `veille/AAAA-MM-JJ.md`, leçons reportées ici.
