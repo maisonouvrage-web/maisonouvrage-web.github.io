@@ -2,22 +2,23 @@
 Modèle d'e-mail Maison Ouvrage (design system du 10/12 : bordeaux, blanc, blanc cassé ; plus aucun brun ni gris).
 À utiliser pour TOUS les e-mails : démarchage, relances, réponses, prises de nouvelles.
 - Logo : img/marque-logo.png en première pièce jointe, inline, appelé par src="cid:att0" (210 × 45).
-- Remplacer les blocs {{…}}. Un seul bouton par e-mail. Garder les styles en ligne tels quels (Gmail ignore les <style>).
+- Remplacer les blocs {{…}}. Un seul bouton par e-mail. Plus simple : générer l'e-mail avec pilotage/outils/email.py. Garder les styles en ligne tels quels (Gmail ignore les <style>).
 - Police : serif (Georgia, repli de DejaVu Serif dans les messageries).
 Couleurs : bordeaux #5E1522 · encre #2A0A10 · texte #4A1C24 · texte doux #7A4650 · blanc #FFFDFA · blanc cassé #F3EDE4 · filet #E6D3D6
 -->
-<div dir="ltr" style="background: #f3ede4; padding: 24px 12px">
+<div dir="ltr" style="background-color: #f3ede4; padding: 24px 12px">
   <table
     role="presentation"
     cellpadding="0"
     cellspacing="0"
     border="0"
     width="100%"
+    bgcolor="#FFFDFA"
     style="
       border-collapse: collapse;
       max-width: 600px;
       margin: 0 auto;
-      background: #fffdfa;
+      background-color: #fffdfa;
       border: 1px solid #e6d3d6;
       border-radius: 14px;
     "
@@ -60,22 +61,14 @@ Couleurs : bordeaux #5E1522 · encre #2A0A10 · texte #4A1C24 · texte doux #7A4
             >{{texte du lien}}</a
           >
         </p>
-        <p style="margin: 6px 0 22px">
-          <a
-            href="https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage"
-            style="
-              display: inline-block;
-              background: #5e1522;
-              color: #fffdfa;
-              text-decoration: none;
-              padding: 13px 26px;
-              border-radius: 999px;
-              font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
-              font-size: 14px;
-            "
-            >Choisir un créneau de 15 minutes &rarr;</a
-          >
-        </p>
+        <!-- Bouton : Gmail supprime « background » en style ; garder bgcolor + background-color + <font color>. -->
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 6px 0 22px; border-collapse: separate">
+          <tr>
+            <td bgcolor="#5E1522" style="background-color: #5e1522; border-radius: 999px; padding: 13px 26px">
+              <a href="https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage" style="color: #fffdfa; text-decoration: none; font-family: Georgia, &quot;DejaVu Serif&quot;, serif; font-size: 14px"><font color="#FFFDFA">Choisir un créneau de 15 minutes &rarr;</font></a>
+            </td>
+          </tr>
+        </table>
         <p style="margin: 0 0 18px">Bien cordialement,</p>
         <table
           role="presentation"
