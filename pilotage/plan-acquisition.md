@@ -4,7 +4,7 @@ Rédigé le 10/12/2026. Mis à jour par Claude chaque lundi, d'après les chiffr
 
 ## D'où vient l'argent
 
-1. **Commissions sur les affaires signées** : c'est la plus grosse source. Une rénovation haut de gamme à Paris coûte de 1 500 à 4 000 € HT le m². Un appartement de 100 m² représente donc 150 000 à 400 000 € de travaux pour les entreprises du Club.
+1. **Commissions sur les affaires signées** : c'est la plus grosse source. Une rénovation complète à Paris coûte environ 700 à 1 500 € HT le m², et davantage en haut de gamme (repères de la page des prix du site). Un appartement de 100 m² représente donc au moins 70 000 à 150 000 € HT de travaux.
 2. **Abonnements au Club** : Chêne 190 €, Marbre 390 €, Vermeil 690 € par mois. C'est un revenu récurrent, et il dépend du volume de pistes qu'on peut prouver.
 
 Tout ce qu'on fait sert à remplir l'un de ces deux tiroirs. Si une action ne mène ni à un projet ni à un abonné, on ne la fait pas.
