@@ -1,0 +1,622 @@
+{
+ "maj": "2026-12-10",
+ "entreprises": [
+  {
+   "nom": "Forge Montepino",
+   "email": "forgemontepino@hotmail.com",
+   "metiers": [
+    "serrurerie"
+   ],
+   "accroche": "votre forge réalise la ferronnerie d'art et la serrurerie sur mesure",
+   "envois": [
+    "2026-11-29",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2262d4bc94f3b9"
+  },
+  {
+   "nom": "Atelier Leherpeur",
+   "email": "cleherpeur@pm.me",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-27"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beb19e669188"
+  },
+  {
+   "nom": "Atelier Lucas",
+   "email": "contact@atelierlucas.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-29"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2262d44148da2b"
+  },
+  {
+   "nom": "Hervé Ébéniste",
+   "email": "herveebeniste@gmail.com",
+   "metiers": [
+    "menuiserie"
+   ],
+   "accroche": "votre savoir-faire d'ébéniste convient aux menuiseries intérieures et aux agencements",
+   "envois": [
+    "2026-11-29"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2262d3c8eaaf4c"
+  },
+  {
+   "nom": "Atelier Delarce",
+   "email": "nicolasdelarce@gmail.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-27"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beb13e290599"
+  },
+  {
+   "nom": "Avenir Rénovations",
+   "email": "contact@avenir-renovations.fr",
+   "metiers": [
+    "tce",
+    "peinture"
+   ],
+   "accroche": "une entreprise de rénovation tous corps d'état comme la vôtre peut prendre plusieurs lots",
+   "envois": [
+    "2026-12-08"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25573c348d5a51"
+  },
+  {
+   "nom": "Besnor",
+   "email": "contact@besnor.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-12-08"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25574d11e4d5a1"
+  },
+  {
+   "nom": "Les Grands Moyens Construction",
+   "email": "construction@lgm-scop.fr",
+   "metiers": [
+    "facade",
+    "tce"
+   ],
+   "accroche": "l'enveloppe du bâtiment (façade, isolation thermique par l'extérieur) est votre cœur de métier",
+   "envois": [
+    "2026-12-09"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-16",
+   "fil_gmail": "1a259c3c74af5324"
+  },
+  {
+   "nom": "Aedifices Construction",
+   "email": "aedificesconstruction@gmail.com",
+   "metiers": [
+    "tce",
+    "gros-oeuvre"
+   ],
+   "accroche": "votre équipe couvre le gros œuvre et la rénovation",
+   "envois": [
+    "2026-12-08"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25574c21b76154"
+  },
+  {
+   "nom": "Jarente Frères",
+   "email": "contact@jarente-freres.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-12-08"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25574cbd55b5e3"
+  },
+  {
+   "nom": "Couverture Poirot",
+   "email": "contact@couverturepoirot.fr",
+   "metiers": [
+    "couverture"
+   ],
+   "accroche": "votre qualification RGE en couverture et votre pratique des toitures anciennes",
+   "envois": [
+    "2026-12-10"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-17",
+   "fil_gmail": "1a25eea51e771463"
+  },
+  {
+   "nom": "Sa-Mds",
+   "email": "mds85677@gmail.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-12-10"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25eea4ba6d505a"
+  },
+  {
+   "nom": "Maidoche",
+   "email": "maidoche@maidoche.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-12-09"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a259c3d560fec20"
+  },
+  {
+   "nom": "Atelier Konstantin",
+   "email": "atelierkonstantin@gmail.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-28",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a22107b898e85a9"
+  },
+  {
+   "nom": "MLG",
+   "email": "rm@mlg-elec.fr",
+   "metiers": [
+    "electricite"
+   ],
+   "accroche": "votre entreprise d'électricité peut répondre seule sur ce lot",
+   "envois": [
+    "2026-12-08"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25574d654048b5"
+  },
+  {
+   "nom": "Atelier Toporkoff",
+   "email": "sophie@ateliertoporkoff.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-27",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beafcb3461f3"
+  },
+  {
+   "nom": "Unimak Bâtiment",
+   "email": "peterunimak@gmail.com",
+   "metiers": [
+    "tce"
+   ],
+   "accroche": "une entreprise tous corps d'état comme la vôtre peut prendre plusieurs lots",
+   "envois": [
+    "2026-12-10"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25eea3e7dedf37"
+  },
+  {
+   "nom": "Paris-Ouest Construction",
+   "email": "info@po-i.com",
+   "metiers": [
+    "tce",
+    "cvc",
+    "gros-oeuvre"
+   ],
+   "accroche": "gros œuvre, second œuvre et génie climatique sous un même toit",
+   "envois": [
+    "2026-12-09"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-16",
+   "fil_gmail": "1a259c3095b0d3df"
+  },
+  {
+   "nom": "DP Bâtiment",
+   "email": "fouda@dpbatiment.fr",
+   "metiers": [
+    "tce"
+   ],
+   "accroche": "une entreprise tous corps d'état comme la vôtre peut prendre plusieurs lots",
+   "envois": [
+    "2026-12-10"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25eea45a388df9"
+  },
+  {
+   "nom": "Ateliers J. de Missolz",
+   "email": "jdemissolz@gmail.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21827737a50ba5"
+  },
+  {
+   "nom": "Ohm Énergies",
+   "email": "contact@ohmenergies.fr",
+   "metiers": [
+    "electricite",
+    "cvc"
+   ],
+   "accroche": "électricité et équipements énergétiques : c'est votre métier",
+   "envois": [
+    "2026-12-09"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a259c3daba54b8e"
+  },
+  {
+   "nom": "Atelier Stéphanie Etienne",
+   "email": "contact@atelier-stephanie-etienne.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-28",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a22107b3f39ec5c"
+  },
+  {
+   "nom": "Maison Haussmann Parquet",
+   "email": "maisonhaussmannparquet@gmail.com",
+   "metiers": [
+    "sols"
+   ],
+   "accroche": "la pose et la restauration de parquets anciens sont votre spécialité",
+   "envois": [
+    "2026-11-26"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2182767134ff18"
+  },
+  {
+   "nom": "Tapissier Pereire",
+   "email": "contact@tapissier-pereire.fr",
+   "metiers": [
+    "tapisserie"
+   ],
+   "accroche": "votre atelier de tapisserie et de décoration textile",
+   "envois": [
+    "2026-11-28",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a22107c18d927e8"
+  },
+  {
+   "nom": "Mise au Verre",
+   "email": "contact@miseauverre.net",
+   "metiers": [
+    "vitrerie"
+   ],
+   "accroche": "la vitrerie et la miroiterie sur mesure sont votre métier",
+   "envois": [
+    "2026-11-27",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beaf7e7bd68c"
+  },
+  {
+   "nom": "Sofrastyl",
+   "email": "contact@sofrastyl.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-28",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a22107a537fdad2"
+  },
+  {
+   "nom": "Staff Plâtrerie Allexandre",
+   "email": "staffplatrerieallexandre@gmail.com",
+   "metiers": [
+    "platrerie"
+   ],
+   "accroche": "le staff et la plâtrerie traditionnelle sont votre spécialité",
+   "envois": [
+    "2026-11-28",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a22107ad2bd8b72"
+  },
+  {
+   "nom": "Atelier Kymata",
+   "email": "atelierkymata@gmail.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2182600e499be4"
+  },
+  {
+   "nom": "Maison Rabillé",
+   "email": "rabillechristophe@neuf.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-27",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beb0b9e2b147"
+  },
+  {
+   "nom": "Advance Ingénierie Services",
+   "email": "direction@advance-ingenierie.fr",
+   "metiers": [
+    "ingenierie"
+   ],
+   "accroche": "votre bureau d'études",
+   "envois": [
+    "2026-12-10"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a25eea36ae473aa"
+  },
+  {
+   "nom": "Asseyons-nous",
+   "email": "contact@asseyons-nous.fr",
+   "metiers": [
+    "tapisserie"
+   ],
+   "accroche": "votre atelier de tapisserie de sièges",
+   "envois": [
+    "2026-11-27",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21beb0539b905e"
+  },
+  {
+   "nom": "Domingues Couverture",
+   "email": "secretariat@dominguescouverture.fr",
+   "metiers": [
+    "couverture"
+   ],
+   "accroche": "une couverture ancienne demande l'habitude des toitures parisiennes et de la zinguerie",
+   "envois": [
+    "2026-12-09"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-16",
+   "fil_gmail": "1a259c3cdf1f2337"
+  },
+  {
+   "nom": "La Corniche Staff",
+   "email": "laurent.pons@lacornichestaff.com",
+   "metiers": [
+    "platrerie"
+   ],
+   "accroche": "corniches, moulures et plafonds : c'est le savoir-faire de votre atelier de Clamart",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-14",
+   "fil_gmail": "1a21825ec75bac7f"
+  },
+  {
+   "nom": "Ferronnerie Dita",
+   "email": "ferronneriedita@gmail.com",
+   "metiers": [
+    "serrurerie"
+   ],
+   "accroche": "la ferronnerie et la métallerie sur mesure sont votre métier",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a218276c318e8a5"
+  },
+  {
+   "nom": "Atelier Pascal Bris",
+   "email": "pascal@atelier-bris.fr",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21825fa6d10ca5"
+  },
+  {
+   "nom": "La Marbrerie Contemporaine",
+   "email": "contact@la-marbrerie-contemporaine.fr",
+   "metiers": [
+    "pierre"
+   ],
+   "accroche": "le marbre et la pierre sont votre métier",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a218277a8b0ba52"
+  },
+  {
+   "nom": "L'Atelier du Renard",
+   "email": "contact@latelierdurenard.com",
+   "metiers": [],
+   "accroche": "",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a2182783a437bf2"
+  },
+  {
+   "nom": "Décomarbre",
+   "email": "decomarbre@decomarbre94.fr",
+   "metiers": [
+    "pierre"
+   ],
+   "accroche": "le marbre et la pierre sont votre métier",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": null,
+   "fil_gmail": "1a21826079e7c517"
+  },
+  {
+   "nom": "Menuiserie Deschenes",
+   "email": "contact@menuiserie-deschenes.fr",
+   "metiers": [
+    "menuiserie"
+   ],
+   "accroche": "vos agencements sur mesure et vos restaurations de menuiseries anciennes",
+   "envois": [
+    "2026-11-26",
+    "2026-12-07"
+   ],
+   "reponse": false,
+   "stop": false,
+   "membre_club": false,
+   "brouillon_prevu": "2026-12-14",
+   "fil_gmail": "1a21825f2297637b"
+  }
+ ]
+}
