@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /social/
+Disallow: /pilotage/
 Sitemap: https://maisonouvrage-web.github.io/sitemap.xml
