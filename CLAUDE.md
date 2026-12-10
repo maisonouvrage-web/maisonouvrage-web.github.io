@@ -82,3 +82,6 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 - 29/11 : section « Vous êtes plutôt » en hologrammes 3D bordeaux qui tournent lentement. Pas de gris, pas de particules, rendu net en pleine résolution.
 - 07/12 : mentions légales : Maison Ouvrage (EI). AP.INVEST a été retiré.
 - 10/12 : création de ce fichier mémoire. Veille automatique chaque lundi : rapport dans `veille/AAAA-MM-JJ.md`, leçons reportées ici.
+- 10/12 : marchés publics : ne pas écrire à l'acheteur. On dépose l'offre sur la plateforme (PLACE), et la visite est souvent obligatoire. Repérer ces marchés tôt et les transmettre à une entreprise du Club avant la date de visite.
+- 10/12 : les chasseurs immobiliers sont une cible clé (leurs acquéreurs achètent des biens à travaux). Proposition : estimation et 3D avant l'offre. Home Select a déjà été contacté (24/11, relance le 07/12) : ne plus le relancer.
+- 10/12 : l'adresse contact@lesdecoreuses.fr n'existe pas (e-mail revenu) : ne plus l'utiliser.
