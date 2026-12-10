@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "sujet": "MaPrimeRénov' 2027 : ce qui change",
+  "publication": "2026-12-14T10:00:00",
+  "objectif": "Particuliers qui hésitent à lancer leurs travaux → demande de projet",
+  "slides": [
+    {"type": "couverture", "etiquette": "Aides · décembre 2026",
+     "titre": [[["MaPrimeRénov'", false]], [["2027 : ce qui ", false], ["change", true]]],
+     "sous_titre": "L'annonce du 9 décembre, expliquée simplement · glissez →"},
+    {"type": "cartes", "etiquette": "Ce qui s'arrête", "titre": [["Ce qui ", false], ["s'arrête", true]],
+     "cartes": [["Les travaux isolés", ["isolation, poêle ou chauffe-eau seuls", "ne seront plus aidés en 2027"]],
+                ["Un budget en baisse", ["environ 1,1 milliard d'euros de moins,", "selon l'annonce du gouvernement"]],
+                ["Les dossiers de 2026", ["133,5 millions d'euros réservés", "à ceux encore en attente"]]]},
+    {"type": "cartes", "etiquette": "Ce qui continue", "titre": [["Ce qui ", false], ["continue", true]],
+     "cartes": [["La rénovation d'ensemble", ["logements classés E, F ou G,", "avec un gain d'au moins deux classes"]],
+                ["Les pompes à chaleur", ["financées par les certificats", "d'économies d'énergie (CEE)"]],
+                ["La copropriété", ["une enveloppe annoncée en hausse,", "718 millions d'euros selon l'Anah"]]]},
+    {"type": "encadre", "etiquette": "Pour votre projet", "titre": [["Ce que ça ", false], ["change", true], [" pour vous", false]],
+     "lignes": [["Penser le projet d'un seul bloc", "normal"], ["isolation, chauffage et finitions ensemble,", "gris"],
+                ["plutôt que geste par geste", "grand"], ["Annonce à confirmer par les textes officiels", "note"]]},
+    {"type": "appel", "etiquette": "Maison Ouvrage", "titre": [[["Un projet ", false], ["complet,", true]], [["bien chiffré", false]]],
+     "texte": ["Nous consultons pour vous des entreprises", "vérifiées, sur un même descriptif.", "Sans honoraires · décrivez votre projet, lien en bio"]}
+  ]
+}
