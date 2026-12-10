@@ -1,0 +1,63 @@
+# Maison Ouvrage · mémoire du projet
+
+Ce fichier est lu au début de chaque session. Il résume ce qui a été produit depuis le 25/11/2026 et les règles apprises.
+**Le mettre à jour à la fin de chaque session** : la section « Journal des leçons » ci-dessous et, si besoin, les autres sections.
+
+## Rôle attendu de Claude
+
+Ingénieur, architecte et commercial à la fois.
+- Ingénieur : site statique propre, rapide, accessible, référencé (SEO, GEO/IA).
+- Architecte : comprendre la rénovation haut de gamme (lots, garanties, sigles, prix au m² à Paris, haussmannien, copropriété).
+- Commercial : chaque production sert l'apport d'affaires, qui consiste à amener des projets aux entreprises du Club et des prescripteurs à la Maison.
+- Proposer de soi-même la prochaine action utile (page, publication, prospection) à la fin de chaque tâche.
+
+## L'entreprise
+
+- **Maison Ouvrage**, entreprise individuelle (EI), nom commercial « Maison Ouvrage ». Ne plus jamais citer AP.INVEST (retiré le 07/12).
+- Métier : apporteur d'affaires en rénovation haut de gamme, Paris et Île-de-France.
+- Particuliers et prescripteurs (architectes, agences, promoteurs, hôtels) : **sans honoraires**.
+- Rémunération : commission versée par l'entreprise retenue, sur le montant HT des affaires signées, selon une convention écrite. Le taux est unique par défaut. **Ne jamais afficher de grille ou de barème de commission dégressif** : ils ont été retirés du site le 27/11.
+- Club entreprises, accessible sur sélection : Chêne 190 €, Marbre 390 €, Vermeil 690 € par mois. Des pistes vérifiées sont envoyées chaque mois. Il faut cocher l'acceptation des conditions générales avant le paiement.
+- Règle pour les architectes : aucune substitution d'entreprise sans leur accord écrit, et rien ne leur est facturé.
+- Contact public : maisonouvrage@gmail.com
+
+## Le site
+
+- GitHub Pages : https://maisonouvrage-web.github.io/ (dépôt `maisonouvrage-web/maisonouvrage-web.github.io`).
+- `index.html` contient tout le site, en un seul fichier d'environ 1,5 Mo. Le modifier par remplacements ciblés et ne jamais le réécrire en entier.
+- Pages SEO (un dossier par page, chacune avec son `index.html`) : renovation-appartement-paris, architecte-interieur-paris, ebeniste-staffeur-paris, trouver-des-chantiers, renovation-appartement-haussmannien, renovation-avant-vente, apporteur-affaires-btp, renovation-copropriete-paris, entreprise-renovation-paris, marbrier-paris, prix-renovation-appartement-paris, journal.
+- **Chaque nouvelle page** doit être ajoutée à `sitemap.xml` (avec sa date), à `llms.txt` et au maillage interne (pied de page ou liens). Une page sans lien entrant est orpheline.
+- SEO : un seul H1 par page, un title de 60 caractères au plus, une meta description de 160 caractères au plus.
+- `robots.txt` bloque `/social/` : ce dossier stocke des médias, ce ne sont pas des pages.
+- Audience : GoatCounter, sans cookies. Les sections sont comptées via le hash.
+- Supabase est prévu pour l'espace client, l'espace partenaire et l'atelier (voir LISEZMOI.md). N'utiliser que la clé anon dans `js/config.js`, jamais la clé service_role.
+- Médias : `img/` (rendus 3D en .webp, par pièce, jour et soir), `plans/` (plans SVG), `fonts/` (DejaVu Serif).
+
+## Charte
+
+- Couleurs : bordeaux `#5E1522` (boutons, hologrammes), beige `#F3EDE4`, sable `#EAE1D4`, blanc cassé `#FFFDFA`, encre `#1C1613`, brun `#4A3326`, cognac `#9C6B45`, laiton `#A9824A`, taupe `#62574F`.
+- Typographie : serif (DejaVu Serif) et sa version condensée.
+- Logo : monogramme dans un octogone. Les couvertures Instagram « À la une » n'affichent qu'une seule lettre.
+- Ton : français soigné, phrases claires, vocabulaire du métier expliqué. Formuler les titres comme un besoin du lecteur (« Vous cherchez… »).
+
+## Routines de contenu
+
+- **Journal** (`journal/index.html`) : environ 3 actualités par jour, commit « Journal du JJ/MM ».
+- **Réseaux** (`social/AAAA-MM-JJ/`) : visuels et carrousels (JPG, avec un PDF pour LinkedIn), commit « Social JJ/MM : sujet » ou « Médias réseaux du JJ/MM ».
+- Instagram : stories classées par rubrique, couvertures « À la une » dans `social/a-la-une/`.
+- Sujets qui ont fonctionné : projet type (salle de bains), carrousels explicatifs (assurance, devis, retenue de garantie), hologramme (voir son intérieur avant les travaux).
+
+## Conventions git
+
+- Messages de commit en français, courts, sur le modèle « Zone : changement » (ex. « Accueil : textes plus clairs »).
+- Développer sur la branche `claude/…` indiquée par la session, puis ouvrir une PR en brouillon.
+
+## Journal des leçons
+
+- 25/11 : candidature au Club : l'accès n'est ouvert qu'après sélection.
+- 27/11 : la grille de commission dégressive a été retirée partout (site, FAQ, Club). Ne pas la réintroduire.
+- 27/11 : audit SEO : H1 unique, longueurs des title et des meta corrigées, page journal reliée.
+- 28/11 : les textes trop abstraits ont été réécrits. Expliquer les sigles (TCE, DO, RC décennale, lots).
+- 29/11 : section « Vous êtes plutôt » en hologrammes 3D bordeaux qui tournent lentement. Pas de gris, pas de particules, rendu net en pleine résolution.
+- 07/12 : mentions légales : Maison Ouvrage (EI). AP.INVEST a été retiré.
+- 10/12 : création de ce fichier mémoire.
