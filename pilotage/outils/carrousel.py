@@ -8,7 +8,8 @@ Types de visuels dans le JSON (clé "slides") :
 - cartes     : {"type":"cartes","etiquette":..,"titre":[[texte, italique?]...],"cartes":[[titre,[ligne,ligne]],...]}  (3 cartes max)
 - encadre    : {"type":"encadre","etiquette":..,"titre":[...],"lignes":[[texte,"normal|gris|grand|note"],...]}
 - appel      : {"type":"appel","etiquette":..,"titre":[[...]...] par ligne,"texte":[ligne, ...]}
-Le texte en italique s'affiche en bordeaux sur fond clair et en pêche sur fond bordeaux, comme sur les carrousels précédents.
+Charte (design system du 10/12) : uniquement bordeaux, blanc et blanc cassé, plus aucun brun.
+Le texte en italique s'affiche en bordeaux sur fond clair et en blanc cassé sur fond bordeaux.
 """
 
 import json, os, sys
@@ -18,12 +19,12 @@ RACINE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file_
 W, H = 1080, 1350
 SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
 ITALIQUE = os.path.join(RACINE, "fonts", "DejaVuSerif-Italic.woff")
-BORDEAUX = (92, 21, 33)
-BEIGE = (245, 238, 228)
-CARTE = (253, 250, 246)
-ENCRE = (28, 22, 19)
-TAUPE = (98, 87, 79)
-PECHE = (240, 205, 180)
+BORDEAUX = (94, 21, 34)      # #5E1522
+BEIGE = (243, 237, 228)      # blanc cassé #F3EDE4
+CARTE = (255, 253, 250)      # blanc #FFFDFA
+ENCRE = (42, 10, 16)         # encre bordeaux #2A0A10 (plus de brun)
+TAUPE = (122, 70, 80)        # texte doux #7A4650 (ex-taupe)
+PECHE = (243, 237, 228)      # italique sur bordeaux : blanc cassé
 
 
 def police(taille, italique=False):
@@ -33,7 +34,7 @@ def police(taille, italique=False):
 def fond(sombre):
     im = Image.new("RGB", (W, H), BORDEAUX if sombre else BEIGE)
     d = ImageDraw.Draw(im)
-    trame = (102, 30, 42) if sombre else (236, 228, 216)
+    trame = (104, 30, 43) if sombre else (234, 225, 212)
     for x in range(0, W, 36):
         d.line([(x, 0), (x, H)], fill=trame)
     for y in range(0, H, 36):
@@ -48,13 +49,13 @@ def espace(d, x, y, texte, f, couleur, pas=5):
 
 
 def entete(d, sombre, etiquette, n, total):
-    c = (225, 200, 195) if sombre else BORDEAUX
+    c = (227, 204, 208) if sombre else BORDEAUX
     espace(d, 72, 74, etiquette.upper(), police(19), c)
     espace(d, W - 72 - 120, 74, f"{n:02d} / {total:02d}", police(19), c, 4)
 
 
 def pied(d, sombre):
-    c = (250, 240, 235) if sombre else ENCRE
+    c = (255, 253, 250) if sombre else ENCRE
     d.rounded_rectangle([72, 1252, 114, 1276], 4, outline=c, width=2)
     d.text((79, 1254), "MO", font=police(15), fill=c)
     d.text((128, 1250), "Maison", font=police(24), fill=c)
@@ -72,7 +73,7 @@ def ligne_riche(d, x, y, morceaux, taille, sombre):
         couleur = (
             (PECHE if sombre else BORDEAUX)
             if it
-            else ((255, 250, 245) if sombre else ENCRE)
+            else ((255, 253, 250) if sombre else ENCRE)
         )
         d.text((x, y), texte, font=f, fill=couleur)
         x += d.textlength(texte, font=f)
@@ -97,7 +98,7 @@ def couverture(s, n, total, sombre=True):
         ligne_riche(d, 72, 470 + i * 100, l, 84, sombre)
     y = 470 + len(s["titre"]) * 100 + 20
     for l in s.get("sous_titre", "").split("\n"):
-        d.text((72, y), l, font=police(32), fill=(240, 225, 220))
+        d.text((72, y), l, font=police(32), fill=(227, 204, 208))
         y += 46
     pied(d, sombre)
     return im
@@ -153,7 +154,7 @@ def appel(s, n, total):
         ligne_riche(d, 72, 470 + i * 100, l, 78, True)
     y = 470 + len(s["titre"]) * 100 + 30
     for l in s["texte"]:
-        d.text((72, y), l, font=police(32), fill=(240, 225, 220))
+        d.text((72, y), l, font=police(32), fill=(227, 204, 208))
         y += 48
     pied(d, True)
     return im

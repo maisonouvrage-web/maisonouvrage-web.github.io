@@ -1,0 +1,132 @@
+<!--
+Modèle d'e-mail Maison Ouvrage (design system du 10/12 : bordeaux, blanc, blanc cassé ; plus aucun brun ni gris).
+À utiliser pour TOUS les e-mails : démarchage, relances, réponses, prises de nouvelles.
+- Logo : img/marque-logo.png en première pièce jointe, inline, appelé par src="cid:att0" (210 × 45).
+- Remplacer les blocs {{…}}. Un seul bouton par e-mail. Garder les styles en ligne tels quels (Gmail ignore les <style>).
+- Police : serif (Georgia, repli de DejaVu Serif dans les messageries).
+Couleurs : bordeaux #5E1522 · encre #2A0A10 · texte #4A1C24 · texte doux #7A4650 · blanc #FFFDFA · blanc cassé #F3EDE4 · filet #E6D3D6
+-->
+<div dir="ltr" style="background: #f3ede4; padding: 24px 12px">
+  <table
+    role="presentation"
+    cellpadding="0"
+    cellspacing="0"
+    border="0"
+    width="100%"
+    style="
+      border-collapse: collapse;
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fffdfa;
+      border: 1px solid #e6d3d6;
+      border-radius: 14px;
+    "
+  >
+    <tr>
+      <td style="padding: 26px 32px 14px; border-bottom: 1px solid #5e1522">
+        <img
+          src="cid:att0"
+          width="210"
+          height="45"
+          alt="Maison Ouvrage"
+          style="display: block; border: 0; width: 210px; height: 45px"
+        />
+      </td>
+    </tr>
+    <tr>
+      <td
+        style="
+          padding: 26px 32px 8px;
+          font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
+          font-size: 15px;
+          line-height: 1.65;
+          color: #4a1c24;
+        "
+      >
+        <p style="margin: 0 0 14px">Bonjour,</p>
+        <p style="margin: 0 0 14px">
+          {{Paragraphe d'accroche lié à leur métier}}
+        </p>
+        <p style="margin: 0 0 14px">
+          {{Qui nous sommes et ce que nous leur apportons}}
+        </p>
+        <ul style="margin: 0 0 14px; padding-left: 22px">
+          <li style="margin: 0 0 4px">{{point 1}}</li>
+          <li style="margin: 0 0 4px">{{point 2}}</li>
+        </ul>
+        <p style="margin: 0 0 14px">
+          {{Phrase avec lien}}
+          <a href="https://maisonouvrage-web.github.io/" style="color: #5e1522"
+            >{{texte du lien}}</a
+          >
+        </p>
+        <p style="margin: 6px 0 22px">
+          <a
+            href="https://calendly.com/maisonouvrage/echange-decouverte-maison-ouvrage"
+            style="
+              display: inline-block;
+              background: #5e1522;
+              color: #fffdfa;
+              text-decoration: none;
+              padding: 13px 26px;
+              border-radius: 999px;
+              font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
+              font-size: 14px;
+            "
+            >Choisir un créneau de 15 minutes &rarr;</a
+          >
+        </p>
+        <p style="margin: 0 0 18px">Bien cordialement,</p>
+        <table
+          role="presentation"
+          cellpadding="0"
+          cellspacing="0"
+          border="0"
+          style="border-collapse: collapse"
+        >
+          <tr>
+            <td
+              style="
+                border-left: 2px solid #5e1522;
+                padding: 2px 0 2px 12px;
+                font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
+                font-size: 13px;
+                line-height: 1.55;
+                color: #7a4650;
+              "
+            >
+              <span style="color: #2a0a10; font-size: 15px"
+                >Maison <i style="color: #5e1522">Ouvrage</i></span
+              ><br />Rénovation de prestige<br />
+              <a
+                href="mailto:maisonouvrage@gmail.com"
+                style="color: #5e1522; text-decoration: none"
+                >maisonouvrage@gmail.com</a
+              >
+              ·
+              <a
+                href="https://maisonouvrage-web.github.io/"
+                style="color: #5e1522; text-decoration: none"
+                >maisonouvrage-web.github.io</a
+              >
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td
+        style="
+          padding: 18px 32px 24px;
+          font-family: Georgia, &quot;DejaVu Serif&quot;, serif;
+          font-size: 11.5px;
+          line-height: 1.5;
+          color: #7a4650;
+        "
+      >
+        Vous recevez ce message à titre professionnel. Pour ne plus être
+        contacté, il suffit de répondre « stop ».
+      </td>
+    </tr>
+  </table>
+</div>
