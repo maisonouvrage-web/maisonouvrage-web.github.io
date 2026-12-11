@@ -16,10 +16,10 @@ Ce que fait le script :
    (« cette semaine, N marchés pour votre métier ; les membres les reçoivent tous »).
 4. Écrit pilotage/appels-offres/nouvelles-AAAA-MM-JJ-HHhMM.md et met à jour vus.json.
 
-Ensuite, Claude écrit les e-mails (pilotage/appels-offres/AAAA-MM-JJ-mails.json, rendus avec
-email.py) et crée les brouillons Gmail tout de suite, ou les envoie quand la date le permet.
-Quand aucune entreprise du réseau ne peut être écrite, chercher 1 ou 2 nouvelles entreprises du
-métier en Île-de-France (adresse professionnelle publiée) : la piste devient le premier e-mail.
+Décision de la dirigeante (11/12) : les pistes sont réservées aux membres du Club. Le détail
+d'un marché n'est envoyé qu'aux membres. Aux autres entreprises, on ne donne que le nombre de
+marchés ouverts dans leur métier (et un marché cité en exemple, sans lien ni référence), avec une proposition
+d'appel de sélection pour le Club.
 """
 
 import datetime
