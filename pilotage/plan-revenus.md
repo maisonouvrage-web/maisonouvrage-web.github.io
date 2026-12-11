@@ -38,5 +38,5 @@ Après chaque appel : noter dans HubSpot (joint ou non, intérêt, rappel prévu
 
 ## Ce qui demande votre décision
 
-- **Premier mois offert ou à prix réduit pour les 5 premiers membres du Club ?** C'est le levier le plus rapide pour obtenir les premiers abonnés et des témoignages. Les prix ne changent pas sans votre accord.
+- ~~Premier mois offert ou à prix réduit pour les 5 premiers membres ?~~ **Décidé le 11/12 : pas d'offre, les prix restent 190, 390 et 690 € HT par mois.** Le Club se vend sur la sélection et sur les pistes réservées aux membres, et la commission sur les affaires apportées reste inchangée.
 - **Les appels** : 30 minutes par jour suffisent. Claude prépare chaque matin la liste des personnes à appeler, avec la piste dont il faut parler.
