@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-15",
+  "sujet": "Rénover un haussmannien : 5 pièges à éviter",
+  "publication": "2026-12-15T10:00:00",
+  "objectif": "Propriétaires d'haussmanniens → demande de projet sur le site",
+  "slides": [
+    {
+      "type": "couverture",
+      "etiquette": "Rénovation · haussmannien",
+      "titre": [
+        [["Rénover un", false]],
+        [["haussmannien :", false]],
+        [
+          ["5 pièges", true],
+          [" à éviter", false]
+        ]
+      ],
+      "sous_titre": "Ce qu'on abîme sans le vouloir · glissez →"
+    },
+    {
+      "type": "cartes",
+      "etiquette": "Les décors",
+      "titre": [
+        ["Ne pas ", false],
+        ["abîmer", true],
+        [" les décors", false]
+      ],
+      "cartes": [
+        [
+          "Les moulures",
+          [
+            "des gaines passées dans les corniches",
+            "et des décors perdus pour de bon"
+          ]
+        ],
+        [
+          "Le parquet",
+          [
+            "un ponçage trop fort ou un remplacement,",
+            "alors qu'il se répare lame par lame"
+          ]
+        ],
+        [
+          "L'isolation",
+          ["un doublage posé à la va-vite", "qui cache moulures et cheminées"]
+        ]
+      ]
+    },
+    {
+      "type": "cartes",
+      "etiquette": "Ce qu'on ne voit pas", "debut": 4,
+      "titre": [
+        ["Ce qu'on ", false],
+        ["ne voit pas", true]
+      ],
+      "cartes": [
+        [
+          "Les réseaux",
+          [
+            "colonnes, plomb, électricité ancienne :",
+            "à vérifier avant de chiffrer"
+          ]
+        ],
+        [
+          "La copropriété",
+          [
+            "murs porteurs, façade, parties communes :",
+            "il faut l'accord de l'assemblée générale"
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "encadre",
+      "etiquette": "La bonne méthode",
+      "titre": [
+        ["Relever ", false],
+        ["avant", true],
+        [" de chiffrer", false]
+      ],
+      "lignes": [
+        ["Un relevé de l'existant,", "normal"],
+        ["puis des devis comparables, lot par lot,", "gris"],
+        ["par des artisans de l'ancien", "grand"],
+        ["Staffeurs, parqueteurs, marbriers : chacun son métier", "note"]
+      ]
+    },
+    {
+      "type": "appel",
+      "etiquette": "Maison Ouvrage",
+      "titre": [
+        [["Votre haussmannien,", false]],
+        [
+          ["entre de ", false],
+          ["bonnes mains", true]
+        ]
+      ],
+      "texte": [
+        "Nous consultons pour vous des entreprises",
+        "et des artisans d'art vérifiés.",
+        "Sans honoraires · décrivez votre projet, lien en bio"
+      ]
+    }
+  ]
+}

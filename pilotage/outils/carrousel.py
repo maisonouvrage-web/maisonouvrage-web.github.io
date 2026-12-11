@@ -5,7 +5,7 @@ Crée social/AAAA-MM-JJ/carrousel-NN.jpg (1080 × 1350) et LinkedIn-carrousel.pd
 
 Types de visuels dans le JSON (clé "slides") :
 - couverture : {"type":"couverture","etiquette":..,"titre":[[texte, italique?], ...] par ligne,"sous_titre":..}
-- cartes     : {"type":"cartes","etiquette":..,"titre":[[texte, italique?]...],"cartes":[[titre,[ligne,ligne]],...]}  (3 cartes max)
+- cartes     : {"type":"cartes","etiquette":..,"titre":[[texte, italique?]...],"cartes":[[titre,[ligne,ligne]],...],"debut":4}  (3 cartes max ; "debut" = numéro de la 1re carte, 1 par défaut)
 - encadre    : {"type":"encadre","etiquette":..,"titre":[...],"lignes":[[texte,"normal|gris|grand|note"],...]}
 - appel      : {"type":"appel","etiquette":..,"titre":[[...]...] par ligne,"texte":[ligne, ...]}
 Charte (design system du 10/12) : uniquement bordeaux, blanc et blanc cassé, plus aucun brun.
@@ -113,7 +113,7 @@ def cartes(s, n, total):
     for i, (titre, lignes) in enumerate(s["cartes"][:3]):
         y = y0 + i * (h + 20)
         d.rounded_rectangle([72, y, W - 72, y + h], 14, fill=CARTE)
-        d.text((98, y + 28), str(i + 1), font=police(32, True), fill=BORDEAUX)
+        d.text((98, y + 28), str(i + s.get("debut", 1)), font=police(32, True), fill=BORDEAUX)
         d.text((158, y + 24), titre, font=police(36), fill=ENCRE)
         yy = y + 76
         for l in lignes[:2]:
