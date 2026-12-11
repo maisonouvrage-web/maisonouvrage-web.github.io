@@ -29,10 +29,7 @@ Rédigé le 10/12/2026 au soir, après la demande de la dirigeante : « rien n'e
 
 ## Script d'appel (2 minutes)
 
-> Bonjour, [prénom] de Maison Ouvrage. Je vous ai envoyé [mardi] un e-mail sur le marché [du théâtre Montansier, lot menuiseries]. Vous l'avez vu ?
-> — [Oui] Parfait. La visite est obligatoire avant le [date] : vous comptez y aller ? … Je peux vous aider à lire le dossier.
-> — [Non] Je vous le résume : [acheteur, lot, date de remise, visite]. C'est un marché pour vous ?
-> Pour info, il y a [46] marchés ouverts en ce moment dans votre métier en Île-de-France. Nos membres du Club les reçoivent tous chaque semaine, dès 190 € HT par mois, sans engagement. Je vous envoie le lien ?
+Le script à jour, avec les objections, est dans les fiches d'appels du jour (`pilotage/appels/AAAA-MM-JJ.md`, la première est celle du 14/12). Depuis le 11/12, on cite le marché en exemple, mais la fiche complète est réservée aux membres du Club.
 
 Après chaque appel : noter dans HubSpot (joint ou non, intérêt, rappel prévu).
 
