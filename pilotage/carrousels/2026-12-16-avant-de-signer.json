@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-16",
+  "sujet": "Avant de signer un devis : 5 vérifications",
+  "publication": "2026-12-16T10:00:00",
+  "objectif": "Particuliers qui préparent des travaux → confiance → demande de projet sur le site",
+  "slides": [
+    {
+      "type": "couverture",
+      "etiquette": "Se protéger · travaux",
+      "titre": [
+        [
+          [
+            "Avant de signer",
+            false
+          ]
+        ],
+        [
+          [
+            "un devis :",
+            false
+          ]
+        ],
+        [
+          [
+            "5 vérifications",
+            true
+          ]
+        ]
+      ],
+      "sous_titre": "10 minutes qui évitent un litige · glissez →"
+    },
+    {
+      "type": "cartes",
+      "etiquette": "L'entreprise",
+      "titre": [
+        [
+          "Elle existe ",
+          false
+        ],
+        [
+          "vraiment",
+          true
+        ]
+      ],
+      "cartes": [
+        [
+          "Son numéro SIRET",
+          [
+            "à vérifier gratuitement sur",
+            "annuaire-entreprises.data.gouv.fr"
+          ]
+        ],
+        [
+          "Sa décennale",
+          [
+            "une attestation de l'année en cours,",
+            "qui couvre bien vos travaux"
+          ]
+        ],
+        [
+          "Ses qualifications",
+          [
+            "RGE si vous demandez des aides,",
+            "Qualibat selon le métier"
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "cartes",
+      "etiquette": "Le devis",
+      "debut": 4,
+      "titre": [
+        [
+          "Un devis ",
+          false
+        ],
+        [
+          "précis",
+          true
+        ]
+      ],
+      "cartes": [
+        [
+          "Tout est écrit",
+          [
+            "quantités, matériaux, marques,",
+            "délais et conditions de paiement"
+          ]
+        ],
+        [
+          "Un acompte mesuré",
+          [
+            "le solde se paie à l'avancement,",
+            "jamais tout avant le chantier"
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "encadre",
+      "etiquette": "La bonne méthode",
+      "titre": [
+        [
+          "Comparer ",
+          false
+        ],
+        [
+          "sur la même base",
+          true
+        ]
+      ],
+      "lignes": [
+        [
+          "Un seul descriptif, pièce par pièce,",
+          "normal"
+        ],
+        [
+          "envoyé à deux ou trois entreprises,",
+          "gris"
+        ],
+        [
+          "comparé poste par poste",
+          "grand"
+        ],
+        [
+          "Le moins cher n'est pas toujours le moins coûteux",
+          "note"
+        ]
+      ]
+    },
+    {
+      "type": "appel",
+      "etiquette": "Maison Ouvrage",
+      "titre": [
+        [
+          [
+            "Nous vérifions",
+            false
+          ]
+        ],
+        [
+          [
+            "pour vous",
+            true
+          ]
+        ]
+      ],
+      "texte": [
+        "Entreprises et artisans d'art vérifiés,",
+        "devis comparables, suivi du chantier.",
+        "Sans honoraires · décrivez votre projet, lien en bio"
+      ]
+    }
+  ]
+}

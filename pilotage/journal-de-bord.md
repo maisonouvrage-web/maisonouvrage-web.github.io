@@ -2,6 +2,13 @@
 
 Une entrée par jour, la plus récente en haut.
 
+## Vendredi 11/12/2026 (après-midi) · « mettre les bouchées doubles »
+- **Site, charte** : tous les bruns et ors retirés du site (accueil et 13 pages), remplacés par le bordeaux, l'encre bordeaux et le blanc cassé. Vérifié par capture avant/après.
+- **Site, 4 nouvelles pages** choisies d'après le volume de recherche Google (OpenSEO) : salle de bains à Paris (390 recherches par mois, difficulté 0), contrat d'apporteur d'affaires (320), rénovation dans le 16e (210), cuisine à Paris (170). Liées depuis l'accueil, les 11 guides, `sitemap.xml` et `llms.txt`. Testées dans un navigateur : liens, FAQ et boutons fonctionnent, aucune erreur.
+- **Protection** : `pilotage/protection.md`, le guide pour ne pas se faire contourner (preuve datée de chaque présentation, non-contournement, suivi J+7 et J+30), vérifier les entreprises, protéger la marque et rester dans les règles.
+- **Instagram** : carrousel « Avant de signer un devis : 5 vérifications » pour le 16/12 à 10 h (`social/2026-12-16/`).
+- **À décider par la dirigeante** : dépôt de la marque à l'INPI (environ 190 €), achat du nom de domaine, relecture de la clause de non-contournement par un avocat.
+
 ## Vendredi 11/12/2026
 - **Instagram** : carrousel « Rénover un haussmannien : 5 pièges » créé et programmé pour le 15/12 à 10 h (`social/2026-12-15/`).
 - **Appels d'offres** : veille sur 4 sources (le BOAMP était coupé : connexion réinitialisée), 149 pistes. Correction de l'outil : les doublons entre sources sont repérés par les mots du titre. 2 annonces vraiment nouvelles : Dourdan (52 logements réhabilités) et Triel-sur-Seine (second œuvre).
