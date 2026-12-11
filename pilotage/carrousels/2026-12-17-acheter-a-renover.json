@@ -1,0 +1,12 @@
+{"date":"2026-12-17","sujet":"Acheter un bien à rénover : estimer les travaux avant l'offre","publication":"2026-12-17T10:00:00","objectif":"Acquéreurs et chasseurs immobiliers → page Estimation des travaux avant l'achat",
+"slides":[
+{"type":"couverture","etiquette":"Achat · bien à rénover","titre":[[["Acheter un bien",false]],[["à rénover :",false]],[["chiffrer avant l'offre",true]]],"sous_titre":"Ce qu'il faut regarder à la visite · glissez →"},
+{"type":"cartes","etiquette":"À la visite","titre":[["Ce qui coûte ",false],["cher",true]],"cartes":[
+ ["L'électricité",["un tableau ancien, peu de prises :","souvent tout à reprendre"]],
+ ["La plomberie",["canalisations en plomb, colonnes,","salle de bains à déplacer"]],
+ ["Les sols",["parquet à réparer ou à remplacer,","chape à refaire sous le carrelage"]]]},
+{"type":"cartes","etiquette":"À vérifier","debut":4,"titre":[["Ce qui demande ",false],["un accord",true]],"cartes":[
+ ["Les murs porteurs",["une étude de structure, puis","l'accord de la copropriété"]],
+ ["Le règlement",["travaux, horaires, pièces d'eau :","à lire avant de s'engager"]]]},
+{"type":"encadre","etiquette":"Les repères à Paris","titre":[["Le budget ",false],["au m²",true]],"lignes":[["Rafraîchissement : 80 à 300 € HT","normal"],["Rénovation partielle : 150 à 500 € HT","gris"],["Complète : 700 à 1 500 € HT","grand"],["Repères indicatifs, seul un devis fait foi","note"]]},
+{"type":"appel","etiquette":"Maison Ouvrage","titre":[[["Le budget travaux",false]],[["sous 48 h",true]]],"texte":["Une fourchette poste par poste et une vue 3D,","avant de faire votre offre.","Sans frais · envoyez l'annonce, lien en bio"]}]}
