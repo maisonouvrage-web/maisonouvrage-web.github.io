@@ -82,11 +82,8 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 
 ## Journal des leçons
 
-- 25/11 : candidature au Club : l'accès n'est ouvert qu'après sélection.
 - 27/11 : la grille de commission dégressive a été retirée partout (site, FAQ, Club). Ne pas la réintroduire.
-- 27/11 : audit SEO : H1 unique, longueurs des title et des meta corrigées, page journal reliée.
 - 28/11 : les textes trop abstraits ont été réécrits. Expliquer les sigles (TCE, DO, RC décennale, lots).
-- 29/11 : section « Vous êtes plutôt » en hologrammes 3D bordeaux qui tournent lentement. Pas de gris, pas de particules, rendu net en pleine résolution.
 - 07/12 : mentions légales : Maison Ouvrage (EI). AP.INVEST a été retiré.
 - 10/12 : création de ce fichier mémoire. Veille automatique chaque lundi : rapport dans `veille/AAAA-MM-JJ.md`, leçons reportées ici.
 - 10/12 : marchés publics : ne pas écrire à l'acheteur. On dépose l'offre sur la plateforme (PLACE), et la visite est souvent obligatoire. Repérer ces marchés tôt et les transmettre à une entreprise du Club avant la date de visite.
@@ -94,8 +91,9 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 - 10/12 : l'adresse contact@lesdecoreuses.fr n'existe pas (e-mail revenu) : ne plus l'utiliser.
 - 10/12 : nouvelle charte bordeaux, blanc et blanc cassé (bruns retirés) appliquée au générateur de carrousels, au logo des e-mails et au nouveau modèle `pilotage/modele-email.html`. Le site public garde encore quelques bruns à remplacer.
 - 10/12 : **chaque e-mail part avec le logo en tête** (rappel de la dirigeante, déjà demandé auparavant). Toujours le générer avec `pilotage/outils/email.py` et joindre `img/marque-logo.png` en PREMIÈRE pièce jointe, inline (`cid:att0`). Jamais d'e-mail en texte brut. Après création, relire le brouillon (FULL_CONTENT) et vérifier `cid:att0_…` et le bouton.
-- 10/12 : Gmail retire `background` des styles en ligne : un bouton en `background:` devient blanc sur blanc. Toujours mettre `bgcolor` + `background-color` + `<font color>` (corrigé dans le modèle et le générateur).
 - 10/12 : appels d'offres : `pilotage/outils/appels-offres.py` lit 5 sources (BOAMP, Maximilien, PLACE, Marchés Online, TED), fusionne les doublons et écrit `pilotage/appels-offres/AAAA-MM-JJ.md`. Marchés Online apporte les bailleurs sociaux (Seqens, ICF, LHSF…) absents du BOAMP. Les pistes sont transmises aux entreprises du réseau, jamais à l'acheteur.
 - 10/12 : **e-mails sobres** (demande de la dirigeante : « le marron c'est pas beau, surtout avec l'encadré »). Logo tout en haut et tout en bas, écriture normale avec des puces, aucun cadre ni couleur. La charte bordeaux reste pour le site et Instagram, pas pour les e-mails. Vérifier dans FULL_CONTENT deux images `cid:att0_…`.
 - 10/12 : **0 réponse sur 39 e-mails « rejoindre le réseau »**, et rien d'encaissé. Ne plus envoyer de demande abstraite : le premier contact avec une entreprise est une piste concrète (marché, lot, date). Chaque piste se termine par l'argument du Club (« N marchés ouverts dans votre métier, les membres les reçoivent tous, dès 190 € HT par mois »), car ces marchés sont le produit du Club. Diagnostic et plan : `pilotage/plan-revenus.md`.
 - 10/12 : **réactivité** (demande de la dirigeante) : veille 3 fois par jour ouvré et brouillon de piste dès qu'une annonce nouvelle est repérée (`pilotage/outils/pistes-auto.py`, mémoire des annonces vues dans `appels-offres/vus.json`, réseau et historique des envois dans `pilotage/reseau.json`). Une entreprise sans réponse reçoit au plus 3 messages : il faut donc sans cesse trouver de nouvelles entreprises.
+- 11/12 : appels d'offres : les doublons entre sources se repèrent par les mots du titre (`pistes-auto.py`), sinon Marchés Online fait passer d'anciens marchés pour nouveaux. Le BOAMP peut couper la connexion : la veille continue avec les 4 autres sources. Depuis la session, Obat et ICAM sont inaccessibles et les entreprises de travaux publient rarement un e-mail : passer par les messages privés et le téléphone. HubSpot exige `hs_legal_basis` (« Legitimate interest – prospect/lead » pour un professionnel).
+- 11/12 : la création des veilles de 12 h 43 et 16 h 43 (envoi automatique) et la modification de la routine du matin ont été refusées par le contrôle automatique. Ne pas contourner : attendre l'accord de la dirigeante.

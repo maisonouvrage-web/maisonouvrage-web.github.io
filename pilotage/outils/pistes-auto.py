@@ -127,6 +127,22 @@ def cle(p):
     return p.get("ref") or p.get("avis") or sans_accents(p.get("objet", ""))[:60]
 
 
+MOTS_VIDES = {"travaux", "marche", "marches", "pour", "dans", "avec", "lots", "accord", "cadre",
+              "realisation", "relatif", "relatifs", "concernant", "france", "objet"}
+
+
+def mots(p):
+    """Mots significatifs du titre : sert à reconnaître une même annonce publiée sur deux sites."""
+    t = re.sub(r"[^a-z0-9 ]", " ", sans_accents(p.get("objet", "")))
+    return frozenset(w for w in t.split() if len(w) >= 5 and w not in MOTS_VIDES)
+
+
+def deja_vue(m, titres):
+    if len(m) < 3:
+        return False
+    return any(len(m & t) >= 0.6 * min(len(m), len(t)) for t in titres)
+
+
 def date_limite(p):
     m = re.match(r"(\d{4}-\d{2}-\d{2})", p.get("date_limite") or "")
     return datetime.date.fromisoformat(m.group(1)) if m else None
@@ -189,11 +205,16 @@ def main():
             par_metier[m] += 1
 
     nouvelles = []
+    titres = [frozenset(k[2:].split()) for k in vus if k.startswith("t:")]
     for p in pistes:
-        k = cle(p)
-        if k in vus:
+        k, m = cle(p), mots(p)
+        if k in vus or deja_vue(m, titres):
+            vus[k] = vus.get(k, aujourdhui.isoformat())
             continue
         vus[k] = aujourdhui.isoformat()
+        if len(m) >= 3:
+            vus["t:" + " ".join(sorted(m))] = aujourdhui.isoformat()
+            titres.append(m)
         if init:
             continue
         dl = date_limite(p)
