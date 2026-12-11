@@ -27,6 +27,7 @@
 - [Rénovation de cuisine à Paris](https://maisonouvrage-web.github.io/renovation-cuisine-paris/)
 - [Rénovation d'appartement dans le 16e](https://maisonouvrage-web.github.io/renovation-appartement-paris-16/)
 - [Contrat d'apporteur d'affaires BTP : les clauses clés](https://maisonouvrage-web.github.io/contrat-apporteur-affaires/)
+- [Estimation des travaux avant l'achat (chasseurs immobiliers, agences, acquéreurs)](https://maisonouvrage-web.github.io/estimation-travaux-avant-achat/)
 
 ## Contact
 
