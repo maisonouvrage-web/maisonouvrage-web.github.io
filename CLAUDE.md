@@ -18,8 +18,8 @@ Claude pilote l'activité comme un directeur commercial et marketing, sans atten
 **Claude le fait seul :**
 - Site : nouvelles pages, textes, journal et référencement, dans le respect de la charte et du design existants. Le flux est le suivant : branche `claude/…`, PR, puis Claude la fusionne lui-même dans `main`.
 - Instagram : créer les visuels (dans `social/AAAA-MM-JJ/`, servis par le site) et programmer les publications dans Metricool (marque « maison.ouvrage »). Au moins 1 publication par jour ouvré, aux meilleures heures données par Metricool.
-- Prospection : chercher des prescripteurs et des entreprises sur le web, les ajouter dans HubSpot (contact, entreprise, source, statut).
-- E-mails de prospection depuis Gmail, **aux professionnels uniquement** (adresse professionnelle, message lié à leur métier). Chaque e-mail est personnalisé, avec une ligne pour se désinscrire et une trace dans HubSpot. Au plus 10 par jour pendant les 2 premières semaines, puis 20. Jamais deux fois la même personne sans réponse en moins de 7 jours, au plus 2 relances, et plus aucun contact après une demande d'arrêt.
+- Prospection : chercher des prescripteurs et des entreprises sur le web, les inscrire dans **le CRM de la dirigeante**, la feuille « CRM Maison Ouvrage » (https://claude.ai/artifact/R8en9pWiSb2zX6mAtckpAt, via Claude Docs) : onglet « Démarchés » pour chaque e-mail ou message privé, onglet « Appels » pour la fiche d'appels (statut : À appeler, Pas joint, À rappeler, Intéressé, Rendez-vous de sélection, Membre du Club, Pas intéressé, Ne plus contacter). HubSpot en double si utile.
+- E-mails de prospection depuis Gmail, **aux professionnels uniquement** (adresse professionnelle, message lié à leur métier). Chaque e-mail est personnalisé, avec une ligne pour se désinscrire et une ligne dans le CRM (onglet « Démarchés »). Au plus 10 par jour pendant les 2 premières semaines, puis 20. Jamais deux fois la même personne sans réponse en moins de 7 jours, au plus 2 relances, et plus aucun contact après une demande d'arrêt.
 - Référencement : OpenSEO (suivi des positions, audits, mots-clés).
 
 **Claude prépare, la dirigeante envoie :**
