@@ -10,6 +10,8 @@ Une entrée par jour, la plus récente en haut.
 - **Messages privés** : 10 messages à des entreprises, chacun avec un marché précis (George V, Palais de Justice, Meudon) dans `messages/2026-12-11.md`.
 - **Site** : 3 actualités dans le journal (éco-PTZ, artisans de la rénovation thermique, projet de loi sur la copropriété).
 - **Réponses** : aucune. Un e-mail inhabituel de jouweyriaklug@gmail.com (photos d'une salle de bains) est signalé à la dirigeante ; il n'a pas été traité comme un contact de prospection.
+- **Mesure et amélioration du jour (nouvelle règle « meilleur que la veille »)** : depuis le 10/12, environ 50 e-mails à froid sont partis, et la seule réponse est un accusé automatique (Ferronnerie Dita). Le seul contact chaud est BDSR, qui nous a écrit le premier le 26/11 mais n'a pas répondu à notre relance écrite du 07/12. **Amélioration testée** : on traite d'abord les contacts chauds, et au téléphone. BDSR est en tête de la fiche d'appels de lundi et dans l'onglet Appels du CRM. **Résultat attendu** : un rendez-vous de sélection avec BDSR d'ici le 18/12. Si cela marche, la routine passera chaque contact qui a répondu au téléphone dans les 48 h.
+- **CRM** : la feuille « CRM Maison Ouvrage » devient le CRM de référence (onglet Appels créé, 14 lignes ; 10 messages privés ajoutés dans Démarchés).
 - **En attente de la dirigeante** : autoriser les veilles de 12 h 43 et 16 h 43, offre de lancement du Club, 30 minutes d'appels par jour.
 
 ## Jeudi 10/12/2026
