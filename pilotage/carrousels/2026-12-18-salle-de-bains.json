@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-18",
+ "sujet": "Salle de bains : ce qui se joue avant le carrelage",
+ "publication": "2026-12-18T10:00:00",
+ "objectif": "Particuliers → page salle de bains",
+ "slides": [
+  {
+   "type": "couverture",
+   "etiquette": "Rénovation · salle de bains",
+   "titre": [
+    [
+     [
+      "Salle de bains :",
+      false
+     ]
+    ],
+    [
+     [
+      "tout se joue",
+      false
+     ]
+    ],
+    [
+     [
+      "avant le carrelage",
+      true
+     ]
+    ]
+   ],
+   "sous_titre": "4 points qu'on ne voit plus après · glissez →"
+  },
+  {
+   "type": "cartes",
+   "etiquette": "Sous le revêtement",
+   "titre": [
+    [
+     "Ce qu'on ",
+     false
+    ],
+    [
+     "ne voit plus",
+     true
+    ]
+   ],
+   "cartes": [
+    [
+     "L'étanchéité",
+     [
+      "une protection sous le carrelage,",
+      "au sol et autour de la douche"
+     ]
+    ],
+    [
+     "Les évacuations",
+     [
+      "la bonne pente, sinon l'eau stagne :",
+      "la douche de plain-pied se prépare tôt"
+     ]
+    ],
+    [
+     "La ventilation",
+     [
+      "une extraction suffisante",
+      "contre l'humidité et les moisissures"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "cartes",
+   "etiquette": "En copropriété",
+   "debut": 4,
+   "titre": [
+    [
+     "Vérifier ",
+     false
+    ],
+    [
+     "avant",
+     true
+    ]
+   ],
+   "cartes": [
+    [
+     "Le règlement",
+     [
+      "une pièce d'eau au-dessus d'une chambre",
+      "du voisin peut être refusée"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "encadre",
+   "etiquette": "Les repères à Paris",
+   "titre": [
+    [
+     "Le budget ",
+     false
+    ],
+    [
+     "indicatif",
+     true
+    ]
+   ],
+   "lignes": [
+    [
+     "Rafraîchissement : 3 000 à 8 000 € HT",
+     "normal"
+    ],
+    [
+     "Rénovation complète, 4 à 6 m² :",
+     "gris"
+    ],
+    [
+     "10 000 à 25 000 € HT",
+     "grand"
+    ],
+    [
+     "Haut de gamme dès 30 000 € HT · seul un devis fait foi",
+     "note"
+    ]
+   ]
+  },
+  {
+   "type": "appel",
+   "etiquette": "Maison Ouvrage",
+   "titre": [
+    [
+     [
+      "Des artisans",
+      false
+     ]
+    ],
+    [
+     [
+      "qui tiennent l'eau",
+      true
+     ]
+    ]
+   ],
+   "texte": [
+    "Plombiers, carreleurs et marbriers vérifiés,",
+    "des devis comparables poste par poste.",
+    "Sans honoraires · décrivez votre projet, lien en bio"
+   ]
+  }
+ ]
+}
