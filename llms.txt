@@ -23,6 +23,10 @@
 - [Entreprise de rénovation à Paris](https://maisonouvrage-web.github.io/entreprise-renovation-paris/)
 - [Marbrier à Paris](https://maisonouvrage-web.github.io/marbrier-paris/)
 - [Prix d'une rénovation à Paris](https://maisonouvrage-web.github.io/prix-renovation-appartement-paris/)
+- [Rénovation de salle de bains à Paris](https://maisonouvrage-web.github.io/renovation-salle-de-bain-paris/)
+- [Rénovation de cuisine à Paris](https://maisonouvrage-web.github.io/renovation-cuisine-paris/)
+- [Rénovation d'appartement dans le 16e](https://maisonouvrage-web.github.io/renovation-appartement-paris-16/)
+- [Contrat d'apporteur d'affaires BTP : les clauses clés](https://maisonouvrage-web.github.io/contrat-apporteur-affaires/)
 
 ## Contact
 
