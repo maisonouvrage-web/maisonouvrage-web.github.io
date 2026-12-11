@@ -7,6 +7,7 @@ Une entrée par jour, la plus récente en haut.
 - **Site, 4 nouvelles pages** choisies d'après le volume de recherche Google (OpenSEO) : salle de bains à Paris (390 recherches par mois, difficulté 0), contrat d'apporteur d'affaires (320), rénovation dans le 16e (210), cuisine à Paris (170). Liées depuis l'accueil, les 11 guides, `sitemap.xml` et `llms.txt`. Testées dans un navigateur : liens, FAQ et boutons fonctionnent, aucune erreur.
 - **Protection** : `pilotage/protection.md`, le guide pour ne pas se faire contourner (preuve datée de chaque présentation, non-contournement, suivi J+7 et J+30), vérifier les entreprises, protéger la marque et rester dans les règles.
 - **Instagram** : carrousel « Avant de signer un devis : 5 vérifications » pour le 16/12 à 10 h (`social/2026-12-16/`).
+- **Fiche Google** (choix n° 1 de la dirigeante) : tout est prêt à copier-coller dans `pilotage/fiche-google.md`, avec le nom, la catégorie, la description, les services, les photos au format JPG (`social/fiche-google/`), les questions et réponses, les 4 premières publications et la méthode pour les avis.
 - **À décider par la dirigeante** : dépôt de la marque à l'INPI (environ 190 €), achat du nom de domaine, relecture de la clause de non-contournement par un avocat.
 
 ## Vendredi 11/12/2026
